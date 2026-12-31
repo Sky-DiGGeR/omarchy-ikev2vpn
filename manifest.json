@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.sky-digger.ikev2vpn",
+  "name": "IKEv2 VPN",
+  "version": "1.0.0",
+  "author": "Aleksey B",
+  "license": "MIT",
+  "description": "IKEv2 (NetworkManager strongswan) split-tunnel VPN status, switching, and profile management in the Omarchy bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "IKEv2 VPN",
+    "description": "Toggle IKEv2 VPN tunnels, switch profiles, and edit split-tunnel subnets, username, or password.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {}
+  }
+}
